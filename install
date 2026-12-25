@@ -50,7 +50,7 @@ install_stage_one() {
     local link
     local -a links=(
         "https://steamcdn-a.akamaihd.net/client/steamcmd_linux.tar.gz"
-        "https://github.com/Bots-United/metamod-p/releases/download/v1.21p109/metamod-p-v1.21p109-linux_ubuntu2404.tar.xz"
+        "https://github.com/Bots-United/metamod-p/releases/download/v1.21p119/metamod-p-v1.21p119-linux_ubuntu2404.tar.xz"
         "https://github.com/alliedmodders/amxmodx/releases/download/1.10.0.5490/amxmodx-1.10.0-git5490-base-linux.tar.gz"
         "https://github.com/alliedmodders/amxmodx/releases/download/1.10.0.5490/amxmodx-1.10.0-git5490-cstrike-linux.tar.gz"
         "https://github.com/yapb/yapb/releases/download/4.4.957/yapb-4.4.957-linux.tar.xz"
